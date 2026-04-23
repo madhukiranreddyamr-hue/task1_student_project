@@ -1,0 +1,2 @@
+FLASK_APP=app.py
+FlASK_DEBUG=True
